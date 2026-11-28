@@ -19,7 +19,7 @@ jobs:
 
       - name: Generate Gradle Wrapper & Build Debug APK
         run: |
-          gradle wrapper --gradle-version 8.2
+          gradle wrapper --gradle-version 8.6
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
 
