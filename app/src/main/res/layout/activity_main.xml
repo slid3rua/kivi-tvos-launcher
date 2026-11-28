@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0E14">
+
+    <ImageView
+        android:id="@+id/bgLayer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="34dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvGreeting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Добрий вечір · Полтава"
+            android:textColor="#CCFFFFFF"
+            android:textSize="14sp"
+            android:shadowColor="#80000000"
+            android:shadowRadius="4" />
+
+        <TextView
+            android:id="@+id/tvDateWeather"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Оновлення погоди..."
+            android:textColor="#E6FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:shadowColor="#80000000"
+            android:shadowRadius="4" />
+
+        <TextClock
+            android:id="@+id/clockView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-8dp"
+            android:format24Hour="HH:mm"
+            android:format12Hour="HH:mm"
+            android:fontFamily="sans-serif-condensed"
+            android:letterSpacing="-0.03"
+            android:textColor="#D9FFFFFF"
+            android:textSize="128sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/fgLayer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="28dp"
+        android:layout_marginEnd="36dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/alertPill"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/pill_bg"
+            android:gravity="center_vertical"
+            android:paddingStart="14dp"
+            android:paddingEnd="16dp"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/alertDot"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="#4ADE80" />
+
+            <TextView
+                android:id="@+id/tvAlertStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Полтава: Відбій"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnWallpaper"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="10dp"
+            android:background="@drawable/item_focus_ring"
+            android:contentDescription="Шпалери"
+            android:focusable="true"
+            android:padding="9dp"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:tint="#FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="30dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvFocusedAppLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/pill_bg"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:text="YouTube"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="88dp"
+            android:background="@drawable/dock_glass_bg"
+            android:gravity="center_vertical"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnInputs"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/item_focus_ring"
+                android:contentDescription="Входи HDMI"
+                android:focusable="true"
+                android:padding="16dp"
+                android:src="@android:drawable/ic_menu_set_as"
+                android:tint="#FFFFFF" />
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="6dp"
+                android:background="#33FFFFFF" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvDock"
+                android:layout_width="wrap_content"
+                android:layout_height="76dp"
+                android:clipChildren="false"
+                android:clipToPadding="false" />
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginEnd="10dp"
+                android:background="#33FFFFFF" />
+
+            <ImageButton
+                android:id="@+id/btnAllApps"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/item_focus_ring"
+                android:contentDescription="Всі додатки"
+                android:focusable="true"
+                android:padding="16dp"
+                android:src="@android:drawable/ic_menu_more"
+                android:tint="#FFFFFF" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
